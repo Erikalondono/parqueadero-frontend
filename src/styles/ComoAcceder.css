@@ -1,0 +1,25 @@
+#como-acceder {
+  background-color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+#como-acceder h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+#como-acceder ol {
+  max-width: 500px;
+  margin: auto;
+  padding: 0;
+  text-align: left;
+}
+
+#como-acceder li {
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #f0f0f0;
+  border-radius: 5px;
+}

@@ -1,0 +1,31 @@
+#conocenos {
+  background-color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+#conocenos h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+#conocenos p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+#conocenos ul {
+  list-style: none;
+  padding: 0;
+}
+
+#conocenos li {
+  background-color: #f0f0f0;
+  margin: 8px auto;
+  padding: 12px;
+  max-width: 500px;
+  border-radius: 5px;
+  font-style: italic;
+}
